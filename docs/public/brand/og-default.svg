@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none" role="img" aria-label="机场榜｜中文机场排行榜与网络消费研究门户">
+  <rect width="1200" height="630" fill="#FAF9F6"/>
+  <rect x="48" y="48" width="1104" height="534" rx="8" fill="#FFFFFF" stroke="#D9D7D0" stroke-width="1.5"/>
+  <rect x="48" y="48" width="1104" height="6" fill="#23344D"/>
+  <path d="M740 140H1080M740 210H1080M740 280H1080M740 350H1080M740 420H1080" stroke="#DCE2EB" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <rect x="780" y="290" width="46" height="170" rx="4" fill="#DCE2EB"/>
+  <rect x="860" y="220" width="46" height="240" rx="4" fill="#947443"/>
+  <rect x="940" y="155" width="46" height="305" rx="4" fill="#23344D"/>
+  <rect x="1020" y="195" width="46" height="265" rx="4" fill="#C4A16B"/>
+  <rect x="104" y="128" width="56" height="56" rx="10" fill="#23344D"/>
+  <rect x="116" y="156" width="6" height="16" rx="1" fill="#DCE2EB"/>
+  <rect x="129" y="147" width="6" height="25" rx="1" fill="#C4A16B"/>
+  <rect x="142" y="139" width="6" height="33" rx="1" fill="#FAF9F6"/>
+  <text x="178" y="168" fill="#23344D" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif" font-size="34" font-weight="700" letter-spacing="3">机场榜</text>
+  <text x="104" y="254" fill="#23344D" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif" font-size="48" font-weight="700">不止看排名，更要看依据。</text>
+  <text x="104" y="320" fill="#657185" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif" font-size="24">多维机场排行榜 · 套餐价格研究 · 品牌深度评测 · 网络性能证据</text>
+  <line x1="104" y1="395" x2="660" y2="395" stroke="#D9D7D0" stroke-width="1.5"/>
+  <text x="104" y="450" fill="#947443" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif" font-size="20" font-weight="600">商业推荐与客观榜单分离｜真实资料快照可溯源</text>
+  <text x="104" y="520" fill="#657185" font-family="ui-monospace, monospace" font-size="20">https://jichangb.homes</text>
+</svg>

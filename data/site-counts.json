@@ -1,0 +1,19 @@
+{
+  "counts": {
+    "brands": 34,
+    "featuredBrands": 15,
+    "regularBrands": 19,
+    "rawPriceRecords": 231,
+    "deduplicatedPlans": 231,
+    "clients": 28,
+    "aiTools": 45,
+    "shortDramaTools": 40,
+    "shortDramaDeduplicatedReuse": 16,
+    "freeResources": 48,
+    "totalOriginalArchiveEntities": 195,
+    "evidenceImages": 24,
+    "factsCount": 374,
+    "qaCount": 687,
+    "keywordCandidateCount": 2748
+  }
+}

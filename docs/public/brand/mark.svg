@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none" role="img" aria-label="机场榜图标">
+  <rect width="64" height="64" rx="12" fill="#23344D"/>
+  <path d="M12 20H52M12 34H52M12 48H52" stroke="#334155" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="15" y="32" width="7" height="18" rx="1.5" fill="#DCE2EB"/>
+  <rect x="28.5" y="22" width="7" height="28" rx="1.5" fill="#C4A16B"/>
+  <rect x="42" y="13" width="7" height="37" rx="1.5" fill="#FAF9F6"/>
+</svg>

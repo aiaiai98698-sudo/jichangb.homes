@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "1.0",
+  "domain": "https://jichangb.homes",
+  "hostname": "jichangb.homes",
+  "siteNameZh": "机场榜",
+  "siteNameEn": "",
+  "positioning": "中文机场排行榜与网络消费研究门户",
+  "slogan": "不止看排名，更要看依据。",
+  "subtitle": "机场推荐、分类榜单、套餐价格、品牌评测及网络技术研究。",
+  "visualTheme": "榜单编辑部 · 现代数据媒体风",
+  "language": "zh-CN",
+  "primaryRecommendedBrand": {
+    "id": "guangsuyun",
+    "name": "光速云",
+    "affiliateUrl": "https://sahude.gsyvipaff.com/#/?code=keqgvT5Y",
+    "couponCode": "AMM",
+    "homeFixedPlanIds": [
+      "guangsuyun-speed",
+      "guangsuyun-quantum",
+      "guangsuyun-lite-yearly",
+      "guangsuyun-snooker-147"
+    ]
+  },
+  "contact": {
+    "telegramHandle": "@XXFF555333",
+    "telegramUrl": "https://t.me/XXFF555333"
+  },
+  "chartWatermark": "机场榜 · jichangb.homes",
+  "featuredCommercialOrder": [
+    "guangsuyun",
+    "twilight",
+    "flycat",
+    "breezenet",
+    "dalaoyun",
+    "xingdaomeng",
+    "jilianyun",
+    "speedworld",
+    "invisible",
+    "u1s1",
+    "weitu",
+    "guangnianti",
+    "kuaili",
+    "ermaoyun",
+    "roxi"
+  ],
+  "regularBrandOrder": [
+    "xiaoming-cloud",
+    "worryfree",
+    "firefly",
+    "yuzoucloud",
+    "civetnet",
+    "yifanyun",
+    "sogoyun",
+    "kexinyun",
+    "flashleap",
+    "globalcloud",
+    "shandianshu",
+    "yunjiexian",
+    "liulianyun",
+    "shenxing",
+    "huanqiuti",
+    "tiziyun",
+    "lingdongcloud",
+    "wavenet",
+    "edgenova"
+  ],
+  "indexableDefault": true,
+  "deployment": {
+    "primary": "apache",
+    "secondary": "cloudflare-pages",
+    "outputDir": "docs/.vitepress/dist"
+  }
+}

@@ -1,0 +1,42 @@
+:root {
+  /* 机场榜 · 榜单编辑部（主站浅色科技编辑风） */
+  --jb-bg: #FAF9F6;
+  --jb-surface: #FFFFFF;
+  --jb-ink: #23344D;
+  --jb-gold: #C4A16B;
+  --jb-gold-deep: #947443;
+  --jb-gold-soft: #F0EBE0;
+  --jb-slate-soft: #DCE2EB;
+  --jb-muted: #657185;
+  --jb-border: #D9D7D0;
+
+  /* Dark Network Observatory（专业数据图表与性能观测台） */
+  --obs-bg: #101827;
+  --obs-panel-1: #172235;
+  --obs-panel-2: #1E2B40;
+  --obs-border: #334155;
+  --obs-grid: #29374B;
+  --obs-ink: #F1F5F9;
+  --obs-muted: #B3C0D1;
+  --obs-series: #8CA9D6;
+  --obs-ok: #54C6A0;
+  --obs-warn: #E7B96B;
+  --obs-fail: #F08B94;
+  --obs-unknown: #A0AABC;
+
+  /* 语义状态（高对比度浅色版） */
+  --jb-ok-bg: #EAF6F1;
+  --jb-ok-ink: #176148;
+  --jb-warn-bg: #FBF4E6;
+  --jb-warn-ink: #7A5416;
+  --jb-info-bg: #EDF2F8;
+  --jb-info-ink: #23344D;
+
+  /* 排版与尺度 */
+  --jb-font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --jb-font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+  --jb-container: 1240px;
+  --jb-reading: 840px;
+  --jb-radius-sm: 4px;
+  --jb-radius-md: 6px;
+}
